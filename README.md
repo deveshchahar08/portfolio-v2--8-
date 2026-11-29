@@ -27,4 +27,4 @@ My personal portfolio website, built with React. It shows my skills, experience,
 
 ## Live Demo
 
-- Live link: _coming soon_
+- Live link: https://portfolio-deveshchahar.netlify.app/

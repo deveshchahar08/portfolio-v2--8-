@@ -28,3 +28,8 @@ My personal portfolio website, built with React. It shows my skills, experience,
 ## Live Demo
 
 - Live link: https://portfolio-deveshchahar.netlify.app/
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/devesh-chahar-347400219/
+- GitHub: https://github.com/deveshchahar08

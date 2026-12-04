@@ -133,6 +133,11 @@ a {
   color: #ffffff;
 }
 
+/* Pull Hire Me a little closer to the Resume button beside it. */
+.nav .hire-btn {
+  margin-left: -10px;
+}
+
 /* ============ Hero ============ */
 .hero {
   position: relative;
@@ -495,6 +500,10 @@ a {
 
 .cover-ecommerce {
   background: linear-gradient(120deg, #0e7490, #0284c7 55%, #38bdf8);
+}
+
+.cover-jobtrail {
+  background: linear-gradient(120deg, #1d4ed8, #2563eb 55%, #60a5fa);
 }
 
 .project-body {

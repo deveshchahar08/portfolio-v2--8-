@@ -21,7 +21,7 @@ function Experience() {
               <div className="timeline-card">
                 <div className="card-header">
                   <h3>MERN Stack Developer Intern — REGex Software</h3>
-                  <span className="card-date">June 2025 – November 2025</span>
+                  <span className="card-date">July 2025 – December 2025</span>
                 </div>
                 <p className="card-place">Jaipur, Rajasthan</p>
                 <ul>

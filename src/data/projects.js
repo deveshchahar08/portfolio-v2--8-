@@ -3,6 +3,7 @@
 
 import criccastImage from "../assets/criccast.jpg";
 import shopkartImage from "../assets/shopkart.jpg";
+import jobtrailImage from "../assets/jobtrail.png";
 
 const projects = [
   {
@@ -34,6 +35,21 @@ const projects = [
     displayUrl: "shopkart-devesh.netlify.app",
     coverClass: "cover-ecommerce",
     image: shopkartImage,
+  },
+  {
+    title: "JobTrail — Job Application Tracker",
+    tech: "React.js | Tailwind CSS | Express.js | MongoDB | JWT",
+    description: [
+      "Full-stack tracker for job applications: register and log in, then add applications with company, role, status, applied date, job link and notes.",
+      "Dashboard shows total, applied, interview and offer counts, with status filters and search by company or role.",
+      "Every user only sees his own applications — each record is saved with the user's id and every request is checked with a JWT token.",
+      "React frontend styled with Tailwind CSS, Express API, MongoDB with Mongoose, and JWT login with hashed passwords.",
+    ],
+    liveLink: "https://jobtrail-devesh.netlify.app",
+    githubLink: "https://github.com/deveshchahar08/jobtrail",
+    displayUrl: "jobtrail-devesh.netlify.app",
+    coverClass: "cover-jobtrail",
+    image: jobtrailImage,
   },
 ];
 

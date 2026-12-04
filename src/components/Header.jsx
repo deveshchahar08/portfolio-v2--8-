@@ -12,7 +12,14 @@ function Header() {
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
-          <a href="#contact" className="btn btn-small">
+          <a
+            href="/Devesh-Chahar-Resume.pdf"
+            download
+            className="btn btn-small btn-outline"
+          >
+            Resume
+          </a>
+          <a href="#contact" className="btn btn-small hire-btn">
             Hire Me
           </a>
         </nav>

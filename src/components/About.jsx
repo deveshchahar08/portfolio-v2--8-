@@ -18,8 +18,9 @@ function About() {
 
           <div className="about-card">
             <p>
-              I am a BCA graduate and a MERN Stack Developer. I completed a
-              six-month internship at REGex Software, Jaipur, where I built
+              I am a BCA graduate and a MERN Stack Developer. I completed an
+              internship at REGex Software, Jaipur (July – December 2025),
+              where I built
               full-stack features using React.js, Node.js, Express.js and
               MongoDB.
             </p>

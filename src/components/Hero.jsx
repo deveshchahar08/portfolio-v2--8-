@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FaGithub, FaLinkedin, FaMapMarkerAlt } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaMapMarkerAlt, FaDownload } from "react-icons/fa";
 
 const roles = [
   "MERN Stack Developer",
@@ -12,7 +12,7 @@ const roles = [
 const badges = ["Open for Job", "Open for Internship"];
 
 const stats = [
-  { value: "6 Months", label: "Internship Experience" },
+  { value: "5+ Months", label: "Internship Experience" },
   { value: "1", label: "Live Product Launched" },
   { value: "10+", label: "Technologies Worked With" },
 ];
@@ -114,6 +114,13 @@ function Hero() {
               className="btn btn-outline"
             >
               <FaLinkedin /> LinkedIn
+            </a>
+            <a
+              href="/Devesh-Chahar-Resume.pdf"
+              download
+              className="btn btn-outline"
+            >
+              <FaDownload /> Resume
             </a>
             <a href="#projects" className="btn btn-outline">
               View Projects

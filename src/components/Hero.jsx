@@ -13,7 +13,7 @@ const badges = ["Open for Job", "Open for Internship"];
 
 const stats = [
   { value: "5+ Months", label: "Internship Experience" },
-  { value: "1", label: "Live Product Launched" },
+  { value: "3", label: "Live Projects Deployed" },
   { value: "10+", label: "Technologies Worked With" },
 ];
 
